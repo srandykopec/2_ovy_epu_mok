@@ -83,7 +83,7 @@ body::after {
    CVIČENIE 1: Stĺpce a jednotka fr
    ============================================================ */
 /* ÚLOHA 1 – mobil (základ)
-   Hint: display, gap, grid-template-columns */
+
 #cv1 .grid {
 
 }
@@ -116,8 +116,8 @@ body::after {
 @media (min-width: 600px)  { #cv2 .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { #cv2 .grid { grid-template-columns: repeat(4, 1fr); } }
 
-/* ÚLOHA 1 + 2 – od tabletu
-   Hint: .full → grid-column: 1 / -1;   .wide → grid-column: span 2; */
+/* ÚLOHA 1 + 2 – od tabletu*/
+  
 @media (min-width: 600px) {
 
 }
