@@ -82,15 +82,18 @@ body::after {
 /* ============================================================
    CVIČENIE 1: Stĺpce a jednotka fr
    ============================================================ */
-/* ÚLOHA 1 – mobil (základ)
+/* ÚLOHA 1 – mobil (základ)*/
 
 #cv1 .grid {
-
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
 }
 
 /* ÚLOHA 2 – tablet */
 @media (min-width: 600px) {
   #cv1 .grid {
+  grid-template-columns: 1fr 1fr;
 
   }
 }
@@ -98,7 +101,7 @@ body::after {
 /* ÚLOHA 3 – desktop */
 @media (min-width: 1000px) {
   #cv1 .grid {
-
+  grid-template-columns: 1fr 1fr 1fr;
   }
 }
 
@@ -113,13 +116,29 @@ body::after {
   gap: 16px;
   grid-template-columns: 1fr;
 }
-@media (min-width: 600px)  { #cv2 .grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1000px) { #cv2 .grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 600px)  {
+   #cv2 .grid {
+    grid-template-columns: repeat(2, 1fr); 
+
+    }
+   }
+@media (min-width: 1000px) { 
+  #cv2 .grid {
+     grid-template-columns: repeat(4, 1fr); 
+
+    } 
+  }
 
 /* ÚLOHA 1 + 2 – od tabletu*/
   
 @media (min-width: 600px) {
+  #cv2 .full{
+    grid-column: 1 / -1;
+  }
 
+  #cv2 .wide{
+    grid-column: span 2;
+  }
 }
 
 /* ÚLOHA 3 – desktop: otestuj bez kódu a zisti, prečo .wide funguje */
@@ -138,25 +157,42 @@ body::after {
   display: grid;
   gap: 16px;
   grid-template-columns: 1fr;
-  /* ÚLOHA 1 – mobil: grid-auto-rows */
+  grid-auto-rows: 100px
 }
 @media (min-width: 600px) {
   #cv3 .grid {
     grid-template-columns: repeat(2, 1fr);
-    /* ÚLOHA 1 – tablet: grid-auto-rows */
+    grid-auto-rows: 120px;
   }
   /* ÚLOHA 2 – .big cez 2 stĺpce */
+  #cv3 .big{
+    grid-column: 1 / 3;
+  }
 }
 @media (min-width: 1000px) {
   #cv3 .grid {
     grid-template-columns: repeat(4, 1fr);
-    /* ÚLOHA 1 – desktop: grid-auto-rows */
+    grid-auto-rows: 140px;
   }
-  /* ÚLOHA 3 – .big: 2 stĺpce a 2 riadky */
 
+
+  /* ÚLOHA 3 – .big: 2 stĺpce a 2 riadky */
+  #cv3 .big{
+    grid-column: span 2;
+    grid-row: span 2    ;
+  }
   /* ÚLOHA 4 – .wide a .tall */
 
+  #cv3 .wide{
+    grid-column: span 2;
+  }
+  
+  #cv3 .tall{
+    grid-row: span 2;
+
+  }
 }
+
 
 /* ⭐ BONUS – grid-auto-flow: dense (pridaj do .grid) */
 
@@ -164,21 +200,35 @@ body::after {
    CVIČENIE 4: Rozloženie stránky cez grid-template-areas
    ============================================================ */
 /* ÚLOHA 1 – prideľ názvy oblastí (platí pre všetky zariadenia) */
-#cv4 .header { /* grid-area: header; */ }
-#cv4 .nav    { }
-#cv4 .main   { }
-#cv4 .aside  { }
-#cv4 .footer { }
+#cv4 .header { grid-area: header;  }
+#cv4 .nav    { grid-area: nav;}
+#cv4 .main   { grid-area: main;}
+#cv4 .aside  { grid-area: aside;}
+#cv4 .footer { grid-area: footer;}
 
 /* ÚLOHA 1 + 2 – mobil: .layout = grid, gap, grid-template-areas (5 riadkov) */
 #cv4 .layout {
-
+  display: grid;
+  gap: 10px;
+  grid-template-areas: 
+    "header"
+    "nav"
+    "main"
+    "aside"
+    "footer"
+  ;
 }
 
 /* ÚLOHA 3 – tablet: 2 stĺpce, nové areas */
 @media (min-width: 600px) {
   #cv4 .layout {
-
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+    "header header"
+    " nav   main"
+    "aside  aside"
+    "footer footer"
+    ;
   }
 }
 
