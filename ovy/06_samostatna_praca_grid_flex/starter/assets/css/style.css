@@ -197,6 +197,9 @@ a {
 
 .main {
   margin: 16px 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
 }
 
 .header {
@@ -213,13 +216,13 @@ a {
 .header__actions {
 }
 
-.main {
-}
-
 .hero {
 }
 
 .cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
 }
 
 .card {
@@ -251,13 +254,36 @@ a {
   .nav__list{
     flex-direction: row;
     gap: 24px;
+
   }
 
   .header__actions{
     display: flex;
+    flex-direction: row-reverse;
   }
 
+
+
+  .cards{
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+
+  }
 }
 
 @media (min-width: 1000px) {
+
+  .main{
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .hero{
+    grid-column: span 2;
+  }
+
+  .cards{
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+
+  }
 }
