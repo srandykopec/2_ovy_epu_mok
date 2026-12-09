@@ -1,0 +1,105 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+  background: #f1f5f9;
+}
+
+ul {
+  list-style: none;
+}
+
+.page {
+  padding: 16px;
+}
+
+.board__box {
+  min-height: 100px;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.board__box--a {
+  background: #1e3a8a;
+}
+
+.board__box--b {
+  background: #059669;
+}
+
+.board__box--c {
+  background: #d97706;
+}
+
+.board__box--d {
+  background: #dc2626;
+}
+
+.board__box--e {
+  background: #7c3aed;
+}
+
+.board__box--f {
+  background: #334155;
+}
+
+.board__title {
+  font-size: 1.1rem;
+}
+
+.board__text {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.tags {
+  margin-top: 12px;
+}
+
+.tags__item {
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.board {
+}
+
+.board__box--a {
+}
+
+.board__box--b {
+}
+
+.board__box--c {
+}
+
+.board__box--d {
+}
+
+.board__box--e {
+}
+
+.board__box--f {
+}
+
+.tags {
+}
+
+.tags__item--1 {
+}
+
+.tags__item--3 {
+}
+
+@media (min-width: 600px) {
+}
+
+@media (min-width: 1000px) {
+}
